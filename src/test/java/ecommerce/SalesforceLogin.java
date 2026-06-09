@@ -27,6 +27,7 @@ public class SalesforceLogin {
 		driver.findElement(By.id("password")).sendKeys("salesforceCPQ28Oct");
 		driver.findElement(By.id("Login")).click();
 
+		//verfication code
 		// temp code = 393SRM1DJV
 		WebElement verificationCode = wait.until(ExpectedConditions.visibilityOfElementLocated(By.name("tc")));
 		verificationCode.sendKeys("4XS8MXW0HH");
